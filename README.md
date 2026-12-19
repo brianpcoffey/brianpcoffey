@@ -7,7 +7,7 @@ I build web services with C# and ASP.NET Core, and the maps and spatial tools on
 
 ### Selected work
 
-| | |
+| Project | What it does |
 |:--|:--|
 | **[Home Finder](https://brianpcoffey.com/Projects/HomeFinder)** | Ranks homes in Redlands, CA by what matters to you, on a live map |
 | **[Route Planner](https://brianpcoffey.com/Projects/Network)** | Shortest paths and service areas over a street network |
