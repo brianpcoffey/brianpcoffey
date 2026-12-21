@@ -1,11 +1,48 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-  <img src="header-light.svg" alt="Brian Coffey, software engineer. Web services and maps." width="100%">
+  <img src="header-light.svg" alt="Brian Coffey, software engineer. Apple apps, web services and maps." width="100%">
 </picture>
 
-I build web services with C# and ASP.NET Core, and the maps and spatial tools on top of them. Lately I also make native apps for Apple devices.
+I make native apps for iPhone, iPad, Mac and Apple Watch, and I build web services with C# and ASP.NET Core, with the maps and spatial tools on top of them.
 
-### Selected work
+### Apps
+
+Four apps in SwiftUI, each for iPhone, iPad, Mac and Apple Watch. No accounts and no servers: what you log stays on your devices and in your own iCloud. Each has a free version and a one-time Pro upgrade.
+
+<table>
+  <tr>
+    <td align="center" width="25%" valign="top">
+      <a href="https://apps.brianpcoffey.com/waterline/"><img src="icons/waterline.png" width="72" alt="Waterline icon"></a><br>
+      <b><a href="https://apps.brianpcoffey.com/waterline/">Waterline</a></b><br>
+      <sub>Aquarium log</sub><br><br>
+      Tap in a water test. See what needs attention, and what to do about it.
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://apps.brianpcoffey.com/halfmoon/"><img src="icons/halfmoon.png" width="72" alt="Halfmoon icon"></a><br>
+      <b><a href="https://apps.brianpcoffey.com/halfmoon/">Halfmoon</a></b><br>
+      <sub>Paycheck checker</sub><br><br>
+      Log your shifts. See what your check should be, and what's missing from it.
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://apps.brianpcoffey.com/sandstep/"><img src="icons/sandstep.png" width="72" alt="Sandstep icon"></a><br>
+      <b><a href="https://apps.brianpcoffey.com/sandstep/">Sandstep</a></b><br>
+      <sub>Residency day log</sub><br><br>
+      Know which state you were in, every day of the year, with the proof next to it.
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://apps.brianpcoffey.com/lilac/"><img src="icons/lilac.png" width="72" alt="Lilac icon"></a><br>
+      <b><a href="https://apps.brianpcoffey.com/lilac/">Lilac</a></b><br>
+      <sub>Private period tracker</sub><br><br>
+      Log your period in one tap. See when the next one is likely, privately.
+    </td>
+  </tr>
+</table>
+
+[All four apps →](https://apps.brianpcoffey.com) &nbsp;·&nbsp; The website's code: [apps-site](https://github.com/brianpcoffey/apps-site)
+
+### Portfolio
+
+A live, full-stack .NET portfolio: 18 interactive demos, mostly GIS and spatial compute, on an ASP.NET Core API with PostgreSQL. The code: [gis-portfolio](https://github.com/brianpcoffey/gis-portfolio).
 
 | Project | What it does |
 |:--|:--|
@@ -13,16 +50,16 @@ I build web services with C# and ASP.NET Core, and the maps and spatial tools on
 | **[Route Planner](https://brianpcoffey.com/Projects/Network)** | Shortest paths and service areas over a street network |
 | **[Fleet Route Optimizer](https://brianpcoffey.com/Projects/Fleet)** | Delivery routes with capacities and time windows |
 | **[US State Explorer](https://brianpcoffey.com/Projects/StateExplorer)** | Compare U.S. states on an interactive ArcGIS dashboard |
-| **[Waterline](https://apps.brianpcoffey.com/waterline)** | An aquarium water test log for iPhone, iPad, Mac and Apple Watch |
 
 [All 18 live demos →](https://brianpcoffey.com/Projects)
 
 ### Tools
 
+**Apple** &nbsp; Swift, SwiftUI, SwiftData, Swift Charts, StoreKit 2, WidgetKit, App Intents, CloudKit<br>
 **Back end** &nbsp; C#, ASP.NET Core, Entity Framework Core, PostgreSQL, SQL Server<br>
 **GIS** &nbsp; ArcGIS Maps SDK for JavaScript, geocoding, spatial analysis<br>
-**Also** &nbsp; C++20, JavaScript, Swift, SwiftUI, Docker, GitHub Actions, Azure DevOps
+**Also** &nbsp; C++20, JavaScript, Docker, GitHub Actions, Azure DevOps
 
 ### Contact
 
-[brianpcoffey.com](https://brianpcoffey.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/brianpatrickcoffey)
+[brianpcoffey.com](https://brianpcoffey.com) &nbsp;·&nbsp; [Apps](https://apps.brianpcoffey.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/brianpatrickcoffey)
