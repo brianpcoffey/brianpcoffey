@@ -46,12 +46,12 @@ A live, full-stack .NET portfolio: 18 interactive demos, mostly GIS and spatial 
 
 | Project | What it does |
 |:--|:--|
-| **[Home Finder](https://brianpcoffey.com/Projects/HomeFinder)** | Ranks homes in Redlands, CA by what matters to you, on a live map |
-| **[Route Planner](https://brianpcoffey.com/Projects/Network)** | Shortest paths and service areas over a street network |
-| **[Fleet Route Optimizer](https://brianpcoffey.com/Projects/Fleet)** | Delivery routes with capacities and time windows |
-| **[US State Explorer](https://brianpcoffey.com/Projects/StateExplorer)** | Compare U.S. states on an interactive ArcGIS dashboard |
+| **[Home Finder](https://gis.brianpcoffey.com/Projects/HomeFinder)** | Ranks homes in Redlands, CA by what matters to you, on a live map |
+| **[Route Planner](https://gis.brianpcoffey.com/Projects/Network)** | Shortest paths and service areas over a street network |
+| **[Fleet Route Optimizer](https://gis.brianpcoffey.com/Projects/Fleet)** | Delivery routes with capacities and time windows |
+| **[US State Explorer](https://gis.brianpcoffey.com/Projects/StateExplorer)** | Compare U.S. states on an interactive ArcGIS dashboard |
 
-[All 18 live demos →](https://brianpcoffey.com/Projects)
+[All 18 live demos →](https://gis.brianpcoffey.com/Projects)
 
 ### Tools
 
